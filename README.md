@@ -3,7 +3,6 @@
 ![alt text](https://img.shields.io/github/v/release/xiaochuanle/hifimeth) ![alt text](https://img.shields.io/badge/Bioinformatics-PacBio%20HiFi-green) ![alt text](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 - [HiFiMeth (v1.1.0)](#hifimeth-v110)
-- [Benchmarking datasets](#warning-benchmarking-datasets)
 - [:warning: CRITICAL: Required PacBio Revio Sequencing Settings for Methylation Detection](#warning-critical-required-pacbio-revio-sequencing-settings-for-methylation-detection)
   - [Required BAM Tags:](#required-bam-tags)
 - [Introduction](#introduction)
@@ -13,14 +12,6 @@
     - [Option 3: Install the GPU version](#option-3-install-the-gpu-version)
 - [Usage](#usage)
 - [Model evaluation](#model-evaluation)
-
-# Benchmarking datasets
-
-`hifimeth` has been comprehensively evaluated on ten plant species by comparing its 5mC (CpG/CHG/CHH) callings against those derived with BS-seq: *Arabidopsis Thaliana*, *Beta Vulgaris*, *Citrus Sinensis*, *Oryza Sativa*, *Physcomitrium Patens*, *Ricinus Communis*, *Salvia Miltiorrhiza*, *Solanum Lycopersicum*, *Solanum Tuberosum*, and *Vitis Vinifera*. To reproducing our benchmarking results, you can:
-* Download sequencing reads (in BAM format) from [GSA](https://ngdc.cncb.ac.cn/gsa/search?searchTerm=CRA037918)
-* Download reference genomes and BS-seq methylation frequency results from [zonodo](https://zenodo.org/records/19493982)
-
-With these datasets at hand, you are ready to call 5mC methylations using `hifimeth` as described in [Usage](#usage), and then evaluate the performance described in [Model evaluation](#model-evaluation)
 
 # :warning: CRITICAL: Required PacBio Revio Sequencing Settings for Methylation Detection
 
@@ -177,4 +168,4 @@ Performance is assessed through a confusion matrx, where True Positives (TP) and
 $ python read_level_eval.py read-level.eval 5
 ```
   
-The python script read_level_eval.py is provided in the torutiral data.
+The python script read_level_eval.py is provided in the tutorial data.
