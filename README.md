@@ -1,4 +1,4 @@
-# Noted: Future versions will be released at https://github.com/Chuanle-Xiao-s-Lab/HiFiMeth
+## Future versions will be released at https://github.com/Chuanle-Xiao-s-Lab/HiFiMeth
 
 # HiFiMeth (v1.2.0)
 
