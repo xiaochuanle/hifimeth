@@ -1,3 +1,5 @@
+# Noted: Future versions will be released at https://github.com/Chuanle-Xiao-s-Lab/HiFiMeth
+
 # HiFiMeth (v1.2.0)
 
 ![alt text](https://img.shields.io/github/v/release/xiaochuanle/hifimeth) ![alt text](https://img.shields.io/badge/Bioinformatics-PacBio%20HiFi-green) ![alt text](https://img.shields.io/badge/License-MIT-yellow.svg)
